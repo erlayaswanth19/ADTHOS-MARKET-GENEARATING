@@ -1,0 +1,325 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adthos Market Generating and Sales</title>
+<style>
+:root {
+    --bg-start: #0b3b66;
+    --bg-mid: #b0c5d4;
+    --bg-end: #1c74b8;
+    --header: #0f2cea;
+    --table-header: #1f4b57;
+    --table-border: #9ec3ce;
+    --table-row: #eef7fa;
+    --text-light: #ffffff;
+    --text-dark: #1f2a30;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at top left, #2b91d1 0%, var(--bg-mid) 40%, var(--bg-start) 100%);
+    color: var(--text-light);
+}
+
+header {
+    background: var(--header);
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-align: center;
+}
+
+header img {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: #fff;
+    padding: 4px;
+}
+
+header .app-name {
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 20px auto 28px;
+}
+
+.section {
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);
+}
+
+.campaign { background: #5f64e5; }
+.pitch { background: #5f64e5; }
+.lead { background: #5f64e5; }
+.market { background: #5f64e5; }
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 6px;
+}
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #1e2a36;
+    color: #fff;
+    margin-top: 8px;
+}
+
+button:hover {
+    background: #101820;
+}
+
+.logo-panel {
+    border: none;
+    padding: 16px;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.logo-panel p {
+    margin: 8px 0 0;
+    font-weight: 600;
+}
+
+.logo-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.logo-line img {
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    background: #fff;
+    padding: 2px;
+}
+
+.table-theme {
+    width: 80%;
+    margin: 14px auto 18px;
+    border-collapse: collapse;
+    background: #1e63ad;
+    color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 0.88rem;
+}
+
+.table-theme th {
+    background: #1e63ad;
+    color: #ffffff;
+    padding: 7px 8px;
+}
+
+.table-theme td {
+    padding: 6px 8px;
+    border: 1px solid #1e63ad;
+    background: #1e63ad;
+    color: #ffffff;
+}
+
+.result-box {
+    margin-top: 12px;
+    padding: 12px;
+    background: #fff;
+    color: var(--text-dark);
+    border-radius: 8px;
+    white-space: pre-wrap;
+}
+
+.footer-note {
+    font-size: 0.9rem;
+    opacity: 0.95;
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    header .app-name {
+        font-size: 1.35rem;
+    }
+}
+</style>
+</head>
+<body>
+<header>
+    <img alt="Adthos logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='20' fill='%231f4b57'/%3E%3Cpath d='M60 18l34 84h-15l-6-16H47l-6 16H26l34-84zm0 31l-9 24h18z' fill='white'/%3E%3C/svg%3E">
+    <div class="app-name">Adthos Market Generating and Sales</div>
+</header>
+
+<div class="container">
+    <div class="logo-panel">
+        <img alt="Adthos mark" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 50'%3E%3Crect width='160' height='50' rx='8' fill='%23ffffff'/%3E%3Ctext x='12' y='32' font-size='24' font-family='Segoe UI, Arial' font-weight='700' fill='%231f4b57'%3EADTHOS%3C/text%3E%3C/svg%3E">
+        <div class="logo-line">
+            <p>Brand Logo</p>
+            <img alt="Brand icon" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' rx='12' fill='%231e63ad'/%3E%3Ccircle cx='40' cy='40' r='20' fill='white'/%3E%3C/svg%3E">
+        </div>
+        <div class="footer-note">Frontend + backend connected with API calls</div>
+    </div>
+
+    <div class="section campaign">
+        <h2>Campaign Generator</h2>
+        <input id="product" placeholder="Product Name">
+        <input id="audience" placeholder="Target Audience">
+        <input id="objective" placeholder="Campaign Objective">
+        <button onclick="generateCampaign()">Generate Campaign</button>
+        <div id="campaignOutput" class="result-box"></div>
+        <table class="table-theme">
+            <tr><th>Product</th><th>Audience</th><th>Objective</th></tr>
+            <tr><td id="campaignProduct">-</td><td id="campaignAudience">-</td><td id="campaignObjective">-</td></tr>
+        </table>
+    </div>
+
+    <div class="section pitch">
+        <h2>Sales Pitch Creator</h2>
+        <input id="client" placeholder="Client Name">
+        <input id="industry" placeholder="Industry">
+        <textarea id="pain" placeholder="Client Pain Points"></textarea>
+        <button onclick="generatePitch()">Generate Sales Pitch</button>
+        <div id="pitchOutput" class="result-box"></div>
+        <table class="table-theme">
+            <tr><th>Client</th><th>Industry</th><th>Pain Point</th></tr>
+            <tr><td id="pitchClient">-</td><td id="pitchIndustry">-</td><td id="pitchPain">-</td></tr>
+        </table>
+    </div>
+
+    <div class="section lead">
+        <h2>Lead Scoring</h2>
+        <input id="budget" placeholder="Budget">
+        <input id="engagement" placeholder="Engagement Score (0-100)">
+        <button onclick="scoreLead()">Calculate Score</button>
+        <table class="table-theme">
+            <tr><th>Budget</th><th>Engagement</th><th>Lead Category</th><th>Total Score</th></tr>
+            <tr><td id="tb1">-</td><td id="tb2">-</td><td id="tb3">-</td><td id="tb4">-</td></tr>
+        </table>
+    </div>
+
+    <div class="section market">
+        <h2>Market Analysis</h2>
+        <input id="mIndustry" placeholder="Industry">
+        <input id="region" placeholder="Region">
+        <button onclick="analyzeMarket()">Generate Analysis</button>
+        <div id="marketOutput" class="result-box"></div>
+        <table class="table-theme">
+            <tr><th>Industry</th><th>Region</th><th>Status</th></tr>
+            <tr><td id="marketIndustry">-</td><td id="marketRegion">-</td><td id="marketStatus">-</td></tr>
+        </table>
+    </div>
+</div>
+
+<script>
+const API_BASE = window.location.protocol === "file:" ? "http://localhost:3000" : "";
+
+async function postData(path, payload) {
+    const response = await fetch(`${API_BASE}${path}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+    });
+
+    if (!response.ok) {
+        throw new Error("Request failed");
+    }
+
+    return response.json();
+}
+
+async function generateCampaign() {
+    const product = document.getElementById("product").value.trim();
+    const audience = document.getElementById("audience").value.trim();
+    const objective = document.getElementById("objective").value.trim();
+
+    try {
+        const data = await postData("/api/campaign", { product, audience, objective });
+        document.getElementById("campaignOutput").innerText = data.result;
+        document.getElementById("campaignProduct").innerText = product || "-";
+        document.getElementById("campaignAudience").innerText = audience || "-";
+        document.getElementById("campaignObjective").innerText = objective || "-";
+    } catch (err) {
+        document.getElementById("campaignOutput").innerText = "Backend connection failed.";
+    }
+}
+
+async function generatePitch() {
+    const client = document.getElementById("client").value.trim();
+    const industry = document.getElementById("industry").value.trim();
+    const pain = document.getElementById("pain").value.trim();
+
+    try {
+        const data = await postData("/api/pitch", { client, industry, pain });
+        document.getElementById("pitchOutput").innerText = data.result;
+        document.getElementById("pitchClient").innerText = client || "-";
+        document.getElementById("pitchIndustry").innerText = industry || "-";
+        document.getElementById("pitchPain").innerText = pain || "-";
+    } catch (err) {
+        document.getElementById("pitchOutput").innerText = "Backend connection failed.";
+    }
+}
+
+async function scoreLead() {
+    const budget = document.getElementById("budget").value.trim();
+    const engagement = document.getElementById("engagement").value.trim();
+
+    try {
+        const data = await postData("/api/lead-score", { budget, engagement });
+        document.getElementById("tb1").innerText = data.budget;
+        document.getElementById("tb2").innerText = data.engagement;
+        document.getElementById("tb3").innerText = data.category;
+        document.getElementById("tb4").innerText = data.score;
+    } catch (err) {
+        document.getElementById("tb3").innerText = "Backend connection failed.";
+    }
+}
+
+async function analyzeMarket() {
+    const industry = document.getElementById("mIndustry").value.trim();
+    const region = document.getElementById("region").value.trim();
+
+    try {
+        const data = await postData("/api/market", { industry, region });
+        document.getElementById("marketOutput").innerText = data.result;
+        document.getElementById("marketIndustry").innerText = industry || "-";
+        document.getElementById("marketRegion").innerText = region || "-";
+        document.getElementById("marketStatus").innerText = "Analysis generated";
+    } catch (err) {
+        document.getElementById("marketStatus").innerText = "Backend connection failed.";
+    }
+}
+</script>
+</body>
+</html>
+
